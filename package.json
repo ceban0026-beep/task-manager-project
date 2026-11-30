@@ -8,7 +8,8 @@
     "test:e2e": "playwright test",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:api": "playwright test tests/petstore-api.spec.ts"
   },
   "dependencies": {
     "react": "^18.3.1",
